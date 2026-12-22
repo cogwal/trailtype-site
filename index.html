@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trailtype: type messy, it comes out clean</title>
+<title>Trailtype fixes your typing as you go</title>
 <meta name="description" content="Trailtype fixes your typing as you go, on your own Mac. Your text never leaves your computer. Open source.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Type messy. It comes out clean.">
+<meta property="og:title" content="Trailtype fixes your typing as you go">
 <meta property="og:description" content="Fixes your typing as you go, on your own Mac. Open source.">
 <meta property="og:image" content="https://cogwal.github.io/trailtype-site/social.png">
 <meta property="og:image:alt" content="Trailtype. Type messy. It comes out clean.">
@@ -14,6 +14,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script src="typing.js" defer></script>
 </head>
 <body>
 <header class="hero">
@@ -29,8 +30,13 @@
     </span>
   </nav>
   <div class="wrap intro">
-    <h1><span>Type messy.</span> <span>It comes out clean.</span></h1>
-    <p class="lead">Trailtype fixes your typing as you go, in the apps you already use. Your text never leaves your computer.</p>
+    <h1>Trailtype fixes your typing as you go.</h1>
+    <p class="lead">Corrections land a few words behind your cursor, in the apps you already use. Your text never leaves your computer.</p>
+    <div class="try">
+      <p class="hidden">Example. You type: can you send me teh adress of the restuarant, i'll book it tonigth. Trailtype makes it: can you send me the address of the restaurant, i'll book it tonight.</p>
+      <p class="line" aria-hidden="true"><span class="space">can you send me the address of the restaurant, i'll book it tonight&nbsp;</span><span class="live">can you send me <mark>the</mark> <mark>address</mark> of the <mark>restaurant</mark>, i'll book it <mark>tonight</mark></span></p>
+      <button class="again" type="button" hidden>Play again</button>
+    </div>
     <div class="actions">
       <a class="button" href="https://github.com/cogwal/trailtype">Follow on GitHub</a>
       <span class="status">In development for Mac. There is no download yet.</span>
@@ -66,7 +72,7 @@
   <section aria-labelledby="calm-title">
     <div class="wrap pair">
       <div class="stack">
-        <h2 id="calm-title">Nothing pops up. You keep typing.</h2>
+        <h2 id="calm-title">Nothing pops up</h2>
         <p class="body">Trailtype sits in the menu bar and corrects the words behind your cursor, right where you wrote them. There is no separate editor, nothing to accept and nothing to paste back.</p>
       </div>
       <div class="stack">
@@ -79,7 +85,7 @@
 
   <section id="privacy" class="band" aria-labelledby="privacy-title">
     <div class="wrap">
-      <h2 id="privacy-title" class="big">What you type stays on your computer.</h2>
+      <h2 id="privacy-title">What you type stays on your computer</h2>
       <div class="facts">
         <p><strong>The AI runs on your Mac</strong>A small language model does the work. There is no account and no cloud service behind it.</p>
         <p><strong>The corrector is cut off</strong>The part that works on your text runs with all network access blocked.</p>
@@ -97,13 +103,6 @@
         <div><dt>It needs Accessibility access</dt><dd>macOS asks for this permission because Trailtype reads and corrects text in other apps.</dd></div>
         <div><dt>What you will need</dt><dd>A Mac with Apple silicon, and space for a language model of about 1.8 GB. It works best in English. A Windows version is in preview.</dd></div>
       </dl>
-    </div>
-  </section>
-
-  <section class="end" aria-labelledby="end-title">
-    <div class="wrap">
-      <h2 id="end-title">Type like you think.</h2>
-      <a class="button light" href="https://github.com/cogwal/trailtype">Follow on GitHub</a>
     </div>
   </section>
 </main>

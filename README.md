@@ -1,7 +1,8 @@
 # Trailtype website
 
 The landing page for [Trailtype](https://github.com/cogwal/trailtype). Plain
-HTML and CSS: no build step, no scripts, no trackers, and nothing loaded from
+HTML and CSS with one small script (`typing.js`, the example at the top): no
+build step, no trackers, and nothing loaded from
 other sites. Open `index.html` to preview it.
 
 GitHub Pages serves the root of `main` (Settings › Pages › Deploy from a branch).
@@ -16,7 +17,7 @@ GitHub Pages serves the root of `main` (Settings › Pages › Deploy from a bra
 
 In `index.html`:
 
-* the two "Follow on GitHub" buttons become "Download for Mac", with the link to the disk image,
+* the "Follow on GitHub" button becomes "Download for Mac", with the link to the disk image,
 * remove "In development for Mac. There is no download yet.",
 * replace the example with real output from the release, and remove the note under it,
 * add the macOS version to "What you will need", once it's tested.
