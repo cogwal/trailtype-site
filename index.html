@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trailtype: type messy, it comes out clean</title>
+<meta name="description" content="Trailtype fixes your typing as you go, on your own Mac. Your text never leaves your computer. Open source.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Type messy. It comes out clean.">
+<meta property="og:description" content="Fixes your typing as you go, on your own Mac. Open source.">
+<meta property="og:image" content="https://cogwal.github.io/trailtype-site/social.png">
+<meta property="og:image:alt" content="Trailtype. Type messy. It comes out clean.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="wrap nav" aria-label="Main">
+    <span class="brand">
+      <svg width="34" height="24" viewBox="0 0 22 16" aria-hidden="true"><rect x="1" y="6.5" width="3" height="3" rx="1.5" fill="currentColor" fill-opacity="0.45"/><rect x="5.5" y="6.5" width="3.5" height="3" rx="1.5" fill="currentColor" fill-opacity="0.7"/><rect x="10.5" y="6.5" width="4" height="3" rx="1.5" fill="currentColor"/><path d="M18 2V14M15.75 14H20.25M15.75 2H20.25" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      Trailtype
+    </span>
+    <span class="links">
+      <a href="#levels">Levels</a>
+      <a href="#privacy">Privacy</a>
+      <a href="https://github.com/cogwal/trailtype">GitHub</a>
+    </span>
+  </nav>
+  <div class="wrap intro">
+    <h1><span>Type messy.</span> <span>It comes out clean.</span></h1>
+    <p class="lead">Trailtype fixes your typing as you go, in the apps you already use. Your text never leaves your computer.</p>
+    <div class="actions">
+      <a class="button" href="https://github.com/cogwal/trailtype">Follow on GitHub</a>
+      <span class="status">In development for Mac. There is no download yet.</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="levels" class="levels" aria-labelledby="levels-title">
+    <div class="wrap demo">
+      <fieldset>
+        <legend id="levels-title">How much should it change?</legend>
+        <label><input type="radio" name="level" id="level-1"><span><strong>Typos only</strong>Fixes misspelled and slipped words.</span></label>
+        <label><input type="radio" name="level" id="level-2"><span><strong>Every word right</strong>Also fixes wrong words and light grammar. The sentence stays yours.</span></label>
+        <label><input type="radio" name="level" id="level-3" checked><span><strong>Rewrite</strong>When you pause, turns a rough sentence into clear English.</span></label>
+      </fieldset>
+      <div class="result">
+        <div>
+          <span class="label">You type</span>
+          <p class="typed">so i am not have milk becuase teh shop was close</p>
+        </div>
+        <div class="outputs" aria-live="polite">
+          <span class="label blue">You get</span>
+          <p class="output for-1">so i am not have milk <mark>because</mark> <mark>the</mark> shop was close</p>
+          <p class="output for-2">so i <mark>do</mark> not have milk <mark>because</mark> <mark>the</mark> shop was <mark>closed</mark></p>
+          <p class="output for-3"><mark>I don't have any</mark> milk <mark>because the</mark> shop was <mark>closed</mark></p>
+        </div>
+        <p class="fine">This example shows what each level is meant to do. The second and third levels are still being built.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="calm-title">
+    <div class="wrap pair">
+      <div class="stack">
+        <h2 id="calm-title">Nothing pops up. You keep typing.</h2>
+        <p class="body">Trailtype sits in the menu bar and corrects the words behind your cursor, right where you wrote them. There is no separate editor, nothing to accept and nothing to paste back.</p>
+      </div>
+      <div class="stack">
+        <div class="keys" role="img" aria-label="Two Option keys"><kbd><b>⌥</b>option</kbd><kbd><b>⌥</b>option</kbd></div>
+        <h3>Didn't want that one?</h3>
+        <p class="body">Double-tap Right Option. Your words come back, and Trailtype remembers, on your Mac, not to make that correction again.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy" class="band" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 id="privacy-title" class="big">What you type stays on your computer.</h2>
+      <div class="facts">
+        <p><strong>The AI runs on your Mac</strong>A small language model does the work. There is no account and no cloud service behind it.</p>
+        <p><strong>The corrector is cut off</strong>The part that works on your text runs with all network access blocked.</p>
+        <p><strong>You can check</strong>The code is open source, under the AGPL&#8209;3.0 licence. <a href="https://github.com/cogwal/trailtype">Read it on GitHub</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="know-title">
+    <div class="wrap know">
+      <h2 id="know-title">Good to know</h2>
+      <dl>
+        <div><dt>It will sometimes get one wrong</dt><dd>It leaves words alone when it isn't sure, so it can miss mistakes. It can also change something you meant. Start on Typos only and go up when you trust it.</dd></div>
+        <div><dt>Some apps are off on purpose</dt><dd>Terminals, code editors, password managers and password fields are skipped. You can add your own exceptions.</dd></div>
+        <div><dt>It needs Accessibility access</dt><dd>macOS asks for this permission because Trailtype reads and corrects text in other apps.</dd></div>
+        <div><dt>What you will need</dt><dd>A Mac with Apple silicon, and space for a language model of about 1.8 GB. It works best in English. A Windows version is in preview.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="end" aria-labelledby="end-title">
+    <div class="wrap">
+      <h2 id="end-title">Type like you think.</h2>
+      <a class="button light" href="https://github.com/cogwal/trailtype">Follow on GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sander Walstock. AGPL-3.0, with commercial licences available.</span>
+    <a href="https://github.com/cogwal/trailtype/issues">Report a problem</a>
+  </div>
+</footer>
+</body>
+</html>
