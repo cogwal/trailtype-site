@@ -7,11 +7,11 @@ other sites. Open `index.html` to preview it.
 
 GitHub Pages serves the root of `main` (Settings › Pages › Deploy from a branch).
 
-## When the domain is ready
+## Domain
 
-1. Settings › Pages › Custom domain: enter it. GitHub adds a `CNAME` file here.
-2. Point the DNS at GitHub as that page explains, then turn on Enforce HTTPS.
-3. In `index.html`, change the address in `og:image` to the new domain.
+https://trailtype.app, set in Settings › Pages and in the `CNAME` file. The DNS
+records are at Cloudflare and must stay on "DNS only". With a new domain, also
+change the addresses at the top of `index.html`.
 
 ## When there is a public download
 
