@@ -19,7 +19,7 @@ In `index.html`:
 
 * add a "Download for Mac" button (`class="button"`) before the status line, with the link to the disk image,
 * remove "In development for Mac. There is no public download yet.",
-* replace the example with real output from the release, and remove the note under it,
+* check that the example (real output of build 28d8123, 25 December 2026) still matches the release, and change the note under it,
 * add the macOS version to "What you will need", once it's tested.
 
 ## Licence
